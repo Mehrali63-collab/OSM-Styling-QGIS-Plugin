@@ -200,6 +200,26 @@ class OSMStylingDialog(QDialog):
         """)
         layout.addWidget(self.status)
 
+        # ----------------------------------------------------
+        # FOOTER - AUTHOR CREDIT
+        # ----------------------------------------------------
+        footer = QLabel(
+            'Developed by <b>Mehr Ali</b> &nbsp;|&nbsp; '
+            '<a href="https://github.com/Mehrali63-collab/OSM-Styling-QGIS-Plugin" '
+            'style="color:#1976D2; text-decoration:none;">GitHub</a>'
+        )
+        footer.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        footer.setOpenExternalLinks(True)
+        footer.setStyleSheet("""
+            QLabel {
+                color: #78909C;
+                font-size: 11px;
+                padding-top: 8px;
+                border-top: 1px solid #ECEFF1;
+            }
+        """)
+        layout.addWidget(footer)
+
         self.apply_button.clicked.connect(self.apply_all_styles)
 
 

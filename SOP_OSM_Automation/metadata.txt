@@ -4,7 +4,7 @@ qgisMinimumVersion=3.22
 qgisMaximumVersion=4.99
 description=One-click cartographic styling for OpenStreetMap (OSM) layers in QGIS
 about=Scans all vector layers loaded in the project, recognises OSM layers by their tag fields (highway, waterway, building, railway, place, amenity, landuse, natural and more) and applies ready-made rule-based symbology to roads, waterways, buildings, railways, places, POIs and other OSM layers. Choose the categories with checkboxes and style everything with one click. Works best with data loaded with QuickOSM or from .osm/.pbf files.
-version=1.0
+version=1.1
 author=Mehr Ali
 email=mehrali6363@gmail.com
 
@@ -19,4 +19,5 @@ experimental=False
 deprecated=False
 
 changelog=
+    1.1 - Added author credit and GitHub link in the plugin window
     1.0 - First release: one-click styling for roads, waterways, buildings, railways, places, POIs and other OSM layers
